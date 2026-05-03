@@ -11,4 +11,10 @@ export default defineNuxtConfig({
       tailwindcss(),
     ],
   },
+  modules: [
+    '@nuxtjs/supabase',
+  ],
+  supabase: {
+    redirect: false,
+  },
 })
