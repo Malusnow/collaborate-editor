@@ -13,6 +13,7 @@ export default defineNuxtConfig({
   },
   modules: [
     '@nuxtjs/supabase',
+    '@nuxt/icon',
   ],
   supabase: {
     redirect: false,
